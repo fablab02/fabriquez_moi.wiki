@@ -8,4 +8,4 @@
 ## machines 
  - découpe laser
 
-![axes machines] (https://github.com/fablab02/fabriquez_moi/blob/master/images/LED-A.jpg)
+![axes machines] (https://raw.githubusercontent.com/fablab02/fabriquez_moi/master/images/LED-A.jpg)
